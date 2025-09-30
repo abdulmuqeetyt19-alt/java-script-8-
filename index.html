@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+
+<body>
+    
+
+    <h2>Signup Form</h2>
+
+    <form onsubmit="return showData();">
+        Name: <input type="text" id="name"><br><br>
+        Email: <input type="text" id="email"><br><br>
+        Password: <input type="password" id="password"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <p id="result"></p>
+
+
+
+    <p id="info">
+        This is a short description of the item.
+        <a href="#" onclick="expand()">Read more</a>
+    </p>
+
+
+<style>
+    .hidden {display: none;}
+    table {border-collapse: collapse; margin-top: 20px;}
+    th, td {border: 1px solid black; padding: 8px;}
+  </style>
+
+<h2>Student Table</h2>
+
+<table id="studentTable">
+  <tr>
+    <th>Index</th>
+    <th>Name</th>
+    <th>Marks</th>
+    <th>Action</th>
+  </tr>
+  <tr id="row0">
+    <td>0</td>
+    <td>Jhone</td>
+    <td>10</td>
+    <td>
+      <button onclick="deleteRow('row0')">Delete</button>
+      <button onclick="editRow('row0')">Edit</button>
+    </td>
+  </tr>
+  <tr id="row1">
+    <td>1</td>
+    <td>Doe</td>
+    <td>9</td>
+    <td>
+      <button onclick="deleteRow('row1')">Delete</button>
+      <button onclick="editRow('row1')">Edit</button>
+    </td>
+  </tr>
+  <tr id="row2">
+    <td>2</td>
+    <td>Mark</td>
+    <td>10</td>
+    <td>
+      <button onclick="deleteRow('row2')">Delete</button>
+      <button onclick="editRow('row2')">Edit</button>
+    </td>
+  </tr>
+  <tr id="row3">
+    <td>3</td>
+    <td>James</td>
+    <td>8</td>
+    <td>
+      <button onclick="deleteRow('row3')">Delete</button>
+      <button onclick="editRow('row3')">Edit</button>
+    </td>
+  </tr>
+</table>
+
+<div id="editForm" class="hidden">
+  <h3>Edit Student</h3>
+  Name: <input type="text" id="editName"><br><br>
+  Marks: <input type="text" id="editMarks"><br><br>
+</div>
+    
+    <script src="app.js"></script>
+</body>
+
+</html>
